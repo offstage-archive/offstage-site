@@ -1,56 +1,68 @@
 # Offstage — allow search engines and AI crawlers
 # LLMs index: https://www.offstage-archive.org/llms.txt
 #
-# One path is excluded from crawling: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
-# That page is an unlisted evidence record served to one recipient by direct link.
+# Two paths are excluded from crawling (unlisted pages; see UNLISTED-PAGES.md):
+#   /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+#   /533727811ca6ca13b5cdf05588efcda76c674adf/
 # The Disallow is repeated inside every named group on purpose. A crawler that has
 # its own group obeys that group only and does not inherit the wildcard group, so a
 # single "User-agent: *" disallow would leave Googlebot and the AI crawlers free to
-# fetch it. Every other path on the site stays allowed, and the Disallow below is a
-# full path with a trailing slash, so it matches that one directory and nothing else.
+# fetch them. Every other path on the site stays allowed. Each Disallow is a full
+# path with a trailing slash, so it matches that one directory and nothing else.
 
 User-agent: *
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: Googlebot
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: Bingbot
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: GPTBot
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: anthropic-ai
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: Google-Extended
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: Applebot-Extended
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 User-agent: meta-externalagent
 Allow: /
 Disallow: /0a4d9a42ab1d5a17bd5d78dd1ae6e18f396b0cb2/
+Disallow: /533727811ca6ca13b5cdf05588efcda76c674adf/
 
 Sitemap: https://www.offstage-archive.org/sitemap.xml
